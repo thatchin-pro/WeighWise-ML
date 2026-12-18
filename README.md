@@ -1,1 +1,1 @@
-# WeightWise-ML
+# WeighWise-ML
